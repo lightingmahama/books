@@ -1,0 +1,366 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    top: 0;
+    position: fixed;
+    backdrop-filter: blur(10px);
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+    font-size: 21px;
+    position: relative;
+}
+a::after{
+    position: absolute;
+    content: '';
+    background-color: aqua;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+}
+a:active::after{
+    width: 100%;
+}
+a:hover::after{
+    width: 100%;
+    transition:0.9s ease all;
+}
+header{
+    margin-top: 45px;
+    height: 80vh;
+    width: 100%;
+    background-image: url(../images/emil-widlund-xrbbXIXAWY0-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    flex-wrap: wrap;
+    font-size: 51px;
+    color: rgb(255, 255, 255);
+}
+.book-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    font-family: sans-serif;
+    background-color: #fdfaf6; /* Creamy background */
+  }
+
+  .book-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 220px;
+    transition: transform 0.2s;
+  }
+
+  .book-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .book-card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .book-card h3 {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #333;
+  }
+
+  .price {
+    font-weight: bold;
+    color: #2c5f5d; /* Dark teal */
+    margin-bottom: 15px;
+  }
+
+  .download-btn {
+    display: inline-block;
+    background: #2c5f5d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+  }
+
+  .download-btn:hover {
+    background: #1e4241;
+  }
+  .contact-section {
+    background-color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: sans-serif;
+  }
+
+  .contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .contact-section h2 {
+    color: #2c5f5d;
+    margin-bottom: 10px;
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .contact-form input, .contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+
+  .submit-btn {
+    background: #1f2055;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+  }
+
+  .submit-btn:hover {
+    background: #12153f;
+  }
+
+  /* Footer Styling */
+  .main-footer {
+    background-color: #3a14c5;
+    color: white;
+    padding: 40px 20px 20px;
+    font-family: sans-serif;
+  }
+
+  .footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+  }
+
+  .footer-brand h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+  }
+
+  .footer-links h4, .footer-social h4 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #4a7e7c;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-links li {
+    margin-bottom: 10px;
+  }
+
+  .footer-links a {
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .footer-links a:hover {
+    color: white;
+    padding-left: 5px;
+  }
+
+  .social-icons a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #4a7e7c;
+    font-size: 0.8rem;
+    color: #aebdbb;
+  }
+  .logo{
+    background: linear-gradient( rgb(7, 7, 44) , hsl(240, 75%, 44%));
+    background-clip: text;
+    -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+  }
+  /* 1. Background Overlay */
+#formOverlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Darkens the background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* 2. The Form Card */
+.form-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    font-family: sans-serif;
+}
+
+.form-card h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* 3. Input Group Layout */
+.customer-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+.customer-form label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    color: #555;
+}
+
+/* 4. Inputs and Textarea Styling */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Critical for padding */
+    font-size: 1rem;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+
+/* The base button style */
+.submit-btnn {
+    position: relative;
+    padding: 2px 5px ;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 19px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden; /* Keeps the animation inside the button */
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+/* Layer 1: The sliding background animation */
+.submit-btnn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%; /* Hidden off-side initially */
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: all 0.6s ease;
+    z-index: -1;
+}
+
+/* Layer 2: The glowing border pulse */
+.submit-btnn::after {
+    content: "";
+    position: absolute;
+    inset: -4px; /* Slightly larger than the button for the glow */
+    background: linear-gradient(45deg, #007bff, #00d2ff, #007bff, #00d2ff);
+    background-size: 400%;
+    z-index: -2;
+    filter: blur(10px); /* Creates the "glow" look */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    border-radius: 12px;
+}
+
+/* --- Hover Effects --- */
+
+.submit-btnn:hover {
+    color: #fff;
+    transform: translateY(-3px); /* Subtle lift */
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* Trigger sliding "shimmer" on hover */
+.submit-btnn:hover::before {
+    left: 100%;
+}
+
+/* Trigger glowing border and animation on hover */
+.submit-btnn:hover::after {
+    opacity: 1;
+    animation: glow-rotate 3s linear infinite;
+}
+
+/* --- Keyframe Animations --- */
+
+@keyframes glow-rotate {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Pressed state for interactivity */
+.submit-btnn:active {
+    transform: translateY(0);
+    box-shadow: 0 5px 10px rgba(0, 123, 255, 0.2);
+}
+

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sir davids books</title>
+    <link rel="stylesheet" href="css/books.css">
+    
+    </style>
+</head>
+<body>
+    
+    <div id="formOverlay">
+        <div class="form-card">
+            <h2>Sign Up</h2>
+            <form id="autoForm">
+                <input type="email" placeholder="Email" required>
+                <p>Please provide your details to get started</p>
+                                <div className="customer-form">
+                                    <label>Name*</label>
+                                    <input type="text" placeholder="Your full name" >
+                                    <label>Email*</label>
+                                    <input type="email" placeholder="Your email address" 
+                                    <label>Phone</label>
+                                    <input type="tel" placeholder="Your phone number" >
+                                    <label>Address</label>
+                                    <textarea placeholder="Your address" ></textarea>
+                                </div>
+                <button type="submit" class="submit-btnn">Submit</button>
+            </form>
+        </div>
+    </div
+  <nav>
+    <ul>
+        <div class="logo"><h1>DAVIDS BOOKS</h1></div>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#book-grid">Books</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <button class="submit-btnn"onclick="toggleForm()">get started</button>
+
+    </ul>
+  </nav>
+   <header  id="hero">
+    <div class="right">
+        <h1>Discover Your New Great Book</h1>
+        
+    </div>
+    </header>
+   <section class="book-grid" id="book-grid">
+  <!-- Book 1 -->
+  <div class="book-card">
+    <img src="images/dan-cutler-WsBtj3RL0fs-unsplash.jpg" alt="Book Cover">
+    <h3>Echoes of Time</h3>
+    <p class="price">$14.99</p>
+    <a href="pdf/Welcome this is Sir David.docx" class="download-btn" target="_blank">Read PDF</a>
+  </div>
+
+  <!-- Book 2 -->
+  <div class="book-card">
+    <img src="images/jules-marvin-eguilos-YrcfSDVli3Y-unsplash.jpg" alt="Book Cover">
+    <h3>The Last Voyage</h3>
+    <p class="price">$12.99</p>
+    <a href="pdfs/last_voyage.pdf" class="download-btn" target="_blank">Read PDF</a>
+  </div>
+
+  <!-- Book 3 -->
+  <div class="book-card">
+    <img src="images/download.jfif" alt="Book Cover">
+    <h3>Oliver twist</h3>
+    <p class="price">$15.50</p>
+    <a href="pdfs/midnight_melodies.pdf" class="download-btn" target="_blank">Read PDF</a>
+  </div>
+
+  <!-- Book 4 -->
+  <div class="book-card">
+    <img src="images/images (1).jfif" alt="Book Cover">
+    <h3>The Forest's Secret</h3>
+    <p class="price">$13.00</p>
+    <a href="pdfs/forest_secret.pdf" class="download-btn" target="_blank">Read PDF</a>
+  </div>
+
+  <!-- Book 5 -->
+  <div class="book-card">
+    <img src="images/images.jfif" alt="Book Cover">
+    <h3>Harry Potter</h3>
+    <p class="price">$11.99</p>
+    <a href="pdfs/woven_dreams.pdf" class="download-btn" target="_blank">Read PDF</a>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2>Get In Touch</h2>
+    <p>Have questions about an order or a specific title? Send us a message!</p>
+    
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="How can we help you?" rows="5" required></textarea>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>Page Turners</h3>
+      <p>Your favorite local bookstore, with words from books to your heart
+        .</p>
+    </div>
+    
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#">Through Unipra North JHS</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; 2026 . All rights reserved.</p>
+  </div>
+</footer>
+   
+    <script src="javascript/books.js"></script>
+</body>
+</html>
